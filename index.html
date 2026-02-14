@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Letter From Kahu 💌</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Section 1: Sealed Envelope -->
+    <section id="envelope-section" class="section active">
+        <div class="envelope-wrapper">
+            <div class="wrapper">
+                <div class="lid one"></div>
+                <div class="lid two"></div>
+                <div class="envelope"></div>
+                <div class="letter">
+                    <p>Click to open 💌</p>
+                </div>
+            </div>
+            <p class="envelope-hint">Hover over the envelope</p>
+        </div>
+    </section>
+
+    <!-- Section 2: Full Letter with Polaroid -->
+    <section id="letter-section" class="section">
+        <div class="letter-paper">
+            <div class="letter-header">
+                <span class="letter-date">February 14, 2026</span>
+            </div>
+            <div class="letter-body">
+                <p class="greeting">My Dearest,</p>
+                <p>Every moment with you feels like a beautiful dream I never want to wake up from. Your smile lights up my world in ways words could never fully express.</p>
+                <p>Through every laugh, every adventure, and every quiet moment together, you've shown me what true happiness looks like.</p>
+                <p>Thank you for being you, for being here, and for filling my life with so much love and joy.</p>
+                <p class="closing">Forever yours,<br><span class="signature">Kahu</span></p>
+            </div>
+            <div class="polaroid-container">
+                <div class="polaroid">
+                    <div class="polaroid-image">
+                        <img src="images/w_kahu.png" alt="Our memory" onerror="this.parentElement.classList.add('placeholder')">
+                    </div>
+                    <div class="polaroid-caption">Us 💕</div>
+                </div>
+            </div>
+            <button class="next-btn" onclick="goToSection('filmroll-section')">See Our Memories →</button>
+        </div>
+    </section>
+
+    <!-- Section 3: Film Roll Photos -->
+    <section id="filmroll-section" class="section">
+        <h2 class="section-title">Your Beloved</h2>
+        <div class="filmroll-container">
+            <div class="filmroll">
+                <div class="film-strip">
+                    <!-- Film holes top -->
+                    <div class="film-holes top">
+                        <span></span><span></span><span></span><span></span><span></span>
+                        <span></span><span></span><span></span><span></span><span></span>
+                        <span></span><span></span><span></span><span></span><span></span>
+                        <span></span><span></span><span></span><span></span><span></span>
+                    </div>
+                    <!-- Photos -->
+                    <div class="film-photos">
+                        <div class="film-photo">
+                            <img src="images/kahu1.png" alt="Memory 1" onerror="this.parentElement.classList.add('placeholder')">
+                            <span class="photo-number">01</span>
+                        </div>
+                        <div class="film-photo">
+                            <img src="images/kahu2.png" alt="Memory 2" onerror="this.parentElement.classList.add('placeholder')">
+                            <span class="photo-number">02</span>
+                        </div>
+                        <div class="film-photo">
+                            <img src="images/kahu_emperor2.png" alt="Memory 3" onerror="this.parentElement.classList.add('placeholder')">
+                            <span class="photo-number">03</span>
+                        </div>
+                        <div class="film-photo">
+                            <img src="images/kahu_mirror_selfie.png" alt="Memory 4" onerror="this.parentElement.classList.add('placeholder')">
+                            <span class="photo-number">04</span>
+                        </div>
+                        <div class="film-photo">
+                            <img src="images/kahu0.png" alt="Memory 5" onerror="this.parentElement.classList.add('placeholder')">
+                            <span class="photo-number">05</span>
+                        </div>
+                        <div class="film-photo">
+                            <img src="images/kahu_eating_ic.png" alt="Memory 6" onerror="this.parentElement.classList.add('placeholder')">
+                            <span class="photo-number">06</span>
+                        </div>
+                        <!-- Duplicate for seamless loop -->
+                        <div class="film-photo">
+                            <img src="images/kahu1.png" alt="Memory 1" onerror="this.parentElement.classList.add('placeholder')">
+                            <span class="photo-number">01</span>
+                        </div>
+                        <div class="film-photo">
+                            <img src="images/kahu_eating_ic.png" alt="Memory 2" onerror="this.parentElement.classList.add('placeholder')">
+                            <span class="photo-number">02</span>
+                        </div>
+                        <div class="film-photo">
+                            <img src="images/kahu_mirror_selfie.png" alt="Memory 3" onerror="this.parentElement.classList.add('placeholder')">
+                            <span class="photo-number">03</span>
+                        </div>
+                    </div>
+                    <!-- Film holes bottom -->
+                    <div class="film-holes bottom">
+                        <span></span><span></span><span></span><span></span><span></span>
+                        <span></span><span></span><span></span><span></span><span></span>
+                        <span></span><span></span><span></span><span></span><span></span>
+                        <span></span><span></span><span></span><span></span><span></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <button class="next-btn" onclick="goToSection('bestmoment-section')">Our Best Moment →</button>
+    </section>
+
+    <!-- Section 4: Best Moment -->
+    <section id="bestmoment-section" class="section">
+        <h2 class="section-title">Our Best Moment</h2>
+        <div class="best-moment-container">
+            <div class="best-photo-frame">
+                <div class="frame-decoration top-left"></div>
+                <div class="frame-decoration top-right"></div>
+                <div class="frame-decoration bottom-left"></div>
+                <div class="frame-decoration bottom-right"></div>
+                <div class="best-photo">
+                    <img src="images/w_kahu.png" alt="Our Best Moment" onerror="this.parentElement.classList.add('placeholder')">
+                </div>
+                <p class="best-moment-caption">The day everything felt perfect ✨</p>
+            </div>
+        </div>
+        <button class="next-btn" onclick="goToSection('closing-section')">Final Message →</button>
+    </section>
+
+    <!-- Section 5: Closing - Manhwa Character -->
+    <section id="closing-section" class="section">
+        <div class="closing-container">
+            <div class="hearts-bg">
+                <span class="floating-heart">💕</span>
+                <span class="floating-heart">💗</span>
+                <span class="floating-heart">💖</span>
+                <span class="floating-heart">💝</span>
+                <span class="floating-heart">💕</span>
+            </div>
+            <div class="manhwa-character">
+                <img class="kahu_holding_flower" src="images/kahu_holding_flower.png" alt="Kahu Holding Flower">  
+            </div>
+            <div class="closing-message">
+                <h1>Happy Valentine's Day!</h1>
+                <p class="closing-subtext">With all my love 💕</p>
+            </div>
+            <button class="restart-btn" onclick="restart()">Read Again 💌</button>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
